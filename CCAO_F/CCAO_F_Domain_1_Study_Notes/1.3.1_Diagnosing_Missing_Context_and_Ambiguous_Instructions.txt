@@ -1,0 +1,118 @@
+DOMAIN 1 — TASK DEFINITION AND PROMPTING TOPIC 1.3 — PROMPT DIAGNOSIS
+AND ITERATION SUBTOPIC 1.3.1 — DIAGNOSING MISSING CONTEXT AND AMBIGUOUS
+INSTRUCTIONS
+
+This topic focuses on identifying why Claude produced an inadequate
+response and selecting the correct corrective action.
+
+It is not simply about rewriting prompts until the output improves. You
+need to diagnose the underlying problem first.
+
+1.  MISSING CONTEXT
+
+Missing context occurs when Claude does not have sufficient information
+to perform the requested task accurately.
+
+Consider this request:
+
+“Compare our sales performance against last year and explain why revenue
+declined.”
+
+The user supplies only the current year’s sales spreadsheet.
+
+What’s missing? - Previous year’s sales data. - Comparable reporting
+periods. - Potentially, relevant business changes or other explanatory
+information.
+
+Claude may still generate a plausible explanation using general
+knowledge, but it cannot establish the actual year-over-year decline
+without the historical data.
+
+Correct approach: Identify the missing information and request the
+required source material. Do not manufacture an explanation.
+
+2.  AMBIGUOUS INSTRUCTIONS
+
+Ambiguity occurs when an instruction has multiple reasonable
+interpretations.
+
+Example: “Prepare a report on recent customer complaints.”
+
+Questions that remain unanswered: - What period qualifies as recent? -
+Which customer segment? - Which complaint categories? - Who is the
+intended audience? - What report format is required?
+
+The correct response is to clarify the requirements that materially
+affect the result, or state a reasonable assumption when clarification
+is unnecessary and the assumption is safe.
+
+3.  DISTINGUISHING MISSING CONTEXT FROM AMBIGUITY
+
+Situation — Problem — Appropriate response - Historical sales
+spreadsheet not supplied — Missing context — Request the spreadsheet. -
+“Recent sales” without a date range — Ambiguity — Clarify the reporting
+period. - Asked to analyse customer churn without customer data —
+Missing context — Obtain authorised data. - “Make the report
+professional” — Ambiguity — Define audience, tone and presentation
+requirements.
+
+4.  DIAGNOSING BEFORE CHANGING THE PROMPT
+
+A common mistake is changing the wording without understanding the
+actual problem.
+
+For example: Claude produces an inaccurate financial report.
+
+Possible causes include: - Incorrect source data. - Missing reporting
+period. - Ambiguous calculation instructions. - Incorrect
+calculations. - Unsupported assumptions.
+
+These require different corrective actions. Simply adding “be more
+accurate” may not solve any of them.
+
+5.  THREE DIAGNOSTIC CATEGORIES TO REMEMBER
+
+When Claude produces a poor response, first identify which category
+applies:
+
+A. INFORMATION PROBLEM - Required data or documents are missing. - The
+source material is outdated. - Claude does not have access to the
+necessary information.
+
+Correction: Supply the correct information or authorised access.
+
+B. INSTRUCTION PROBLEM - The task is ambiguous. - Requirements are
+incomplete. - Constraints are missing. - Multiple instructions conflict.
+
+Correction: Clarify or restructure the instructions.
+
+C. EXECUTION OR CAPABILITY PROBLEM - The task requires calculations that
+haven’t been verified. - The requested action requires an unavailable
+integration. - The selected approach is unsuitable for the task.
+
+Correction: Use an appropriate tool, capability or workflow, rather than
+merely rewriting the prompt.
+
+6.  A PRACTICAL DIAGNOSTIC APPROACH
+
+When an output is inadequate, follow this order: 1. Check whether Claude
+understood the intended business objective. 2. Check whether all
+necessary information was provided. 3. Check whether the instructions
+and constraints were clear. 4. Check whether the selected capability can
+perform the task. 5. Identify the specific deficiency and apply a
+targeted correction.
+
+This avoids unnecessary prompt changes and repeated attempts that don’t
+address the actual problem.
+
+COMPLETION CHECKLIST
+
+Covered: - Missing context. - Ambiguous instructions. - Difference
+between information and instruction problems. - Capability-related
+deficiencies. - Diagnosing before modifying a prompt. - Selecting an
+appropriate corrective action.
+
+Important examination distinction: Missing information should not be
+solved by guessing; ambiguity should not be solved by inventing
+requirements; and capability limitations should not be solved merely by
+making the prompt longer.

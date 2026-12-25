@@ -1,0 +1,154 @@
+DOMAIN 1 — TASK DEFINITION AND PROMPTING TOPIC 1.2 — TASK DECOMPOSITION
+AND SEQUENCING SUBTOPIC 1.2.2 — SEQUENCING, FOLLOW-UP PROMPTS AND
+CONTEXT MANAGEMENT
+
+This subtopic covers how to manage a multi-step interaction with Claude
+so that each instruction builds correctly on previous work.
+
+There are three important concepts: 1. Prompt sequencing. 2. Follow-up
+prompts. 3. Maintaining relevant context across stages.
+
+1.  PROMPT SEQUENCING
+
+Prompt sequencing means providing instructions in a deliberate order so
+that Claude completes tasks in the correct dependency order.
+
+Consider a technical architecture assessment.
+
+You want Claude to: - Review the existing architecture. - Identify
+scalability problems. - Recommend architectural changes. - Prepare an
+implementation roadmap.
+
+The appropriate sequence is:
+
+First: Provide the architecture documents and ask Claude to describe the
+existing architecture.
+
+Second: Ask it to identify bottlenecks, limitations and risks based on
+the architecture.
+
+Third: Ask it to recommend improvements addressing the identified
+issues.
+
+Fourth: Ask it to prepare an implementation roadmap based on the
+accepted recommendations.
+
+The sequence matters because recommendations should be based on the
+actual architecture and identified problems, not assumptions.
+
+2.  FOLLOW-UP PROMPTS
+
+A follow-up prompt continues an existing task using the previous
+conversation as context.
+
+For example:
+
+Initial prompt: “Analyse the attached quarterly sales report and
+identify the three regions with the largest revenue decline.”
+
+Follow-up prompt: “Now investigate the possible reasons for the decline
+in those three regions. Use the supplied regional performance data.”
+
+Second follow-up: “Prepare an executive summary with the findings and
+recommendations.”
+
+The follow-up prompts avoid repeating all the background information
+when the relevant context is already available.
+
+However, the follow-up must be sufficiently clear about what previous
+result it refers to.
+
+3.  MAINTAINING CONTEXT ACROSS MULTIPLE STEPS
+
+Claude uses conversation context to interpret follow-up instructions.
+
+However, context management becomes important when: - Conversations
+become very long. - Multiple unrelated tasks are discussed. -
+Requirements change during the workflow. - Important information is
+buried in earlier messages. - You move work between separate
+conversations.
+
+A good workflow should preserve the information necessary for subsequent
+steps.
+
+Three practical approaches:
+
+A. EXPLICIT REFERENCES
+
+Refer to a specific previous result.
+
+Example: “Using the three highest-priority risks identified in your
+previous analysis, prepare a mitigation plan.”
+
+This is better than saying “Now do the next step.”
+
+B. CONTEXT SUMMARIES
+
+For long-running tasks, ask Claude to create a concise summary of: -
+Business objective. - Relevant source material. - Decisions already
+made. - Current findings. - Outstanding tasks. - Constraints and
+assumptions.
+
+This summary can be used to continue work in a new conversation when
+necessary.
+
+C. PERSISTENT CONTEXT THROUGH PROJECTS
+
+Claude Projects can provide a dedicated workspace with project
+instructions and knowledge sources.
+
+This is useful when work continues across multiple conversations.
+
+For example, a company can maintain a Project containing: - Product
+documentation. - Architecture diagrams. - Coding standards. - Business
+requirements. - Project-specific instructions.
+
+Claude can then use the relevant Project context in conversations within
+that workspace.
+
+Remember that Project knowledge and conversation context are not
+identical: uploading a document to a Project does not mean every detail
+from every previous conversation is automatically preserved.
+
+4.  CONTEXT LIMITATIONS AND CONTEXT LOSS
+
+An important distinction for the examination:
+
+Conversation history is not unlimited working memory.
+
+As conversations grow, earlier information may become less accessible or
+may need to be summarised.
+
+You should not assume Claude will always retain every detail perfectly.
+
+For important workflows: - Preserve critical requirements explicitly. -
+Keep authoritative source documents available. - Summarise decisions and
+unresolved issues. - Verify important facts before relying on them in
+later stages.
+
+5.  HANDLING CHANGED REQUIREMENTS
+
+Requirements can change while a task is in progress.
+
+Example:
+
+Initially: “Prepare a detailed technical architecture report.”
+
+Later: “Change the audience to senior management. Keep the technical
+findings, but focus on business impact, implementation cost and
+operational risk.”
+
+Claude should adapt the deliverable to the updated requirement without
+unnecessarily discarding valid earlier findings.
+
+A good follow-up instruction identifies: - What has changed. - What
+remains unchanged. - Which earlier outputs should be retained. - What
+the new deliverable should look like.
+
+This avoids inconsistent outputs across multiple stages.
+
+COMPLETION CHECKLIST
+
+Covered: - Prompt sequencing. - Follow-up prompts. - Conversation
+context. - Context summaries. - Projects as persistent workspace. -
+Context limitations. - Changed requirements.

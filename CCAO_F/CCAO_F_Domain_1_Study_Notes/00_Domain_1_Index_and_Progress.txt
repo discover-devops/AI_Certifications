@@ -1,0 +1,36 @@
+CLAUDE CERTIFIED ASSOCIATE – FOUNDATIONS (CCAO-F) DOMAIN 1: TASK
+DEFINITION AND PROMPTING STUDY NOTES INDEX AND PROGRESS
+
+Basis These notes compile the Domain 1 teaching content from this study
+conversation. The wording, explanations, examples, tables and teaching
+structure are retained from the lessons. This is a study compilation,
+not an official Anthropic publication.
+
+DOMAIN 1 Task Definition and Prompting Official exam weight: 15%
+
+The domain was taught through three topics:
+
+TOPIC 1.1 – PROMPT CONSTRUCTION 1.1.1 Understanding the anatomy of a
+good prompt 1.1.2 Audience, business objective and task requirements
+
+TOPIC 1.2 – TASK DECOMPOSITION AND SEQUENCING 1.2.1 Breaking complex
+tasks into manageable steps 1.2.2 Sequencing, follow-up prompts and
+context management 1.2.3 Workflow checkpoints, iteration and validation
+
+TOPIC 1.3 – PROMPT DIAGNOSIS AND ITERATION 1.3.1 Diagnosing missing
+context and ambiguous instructions 1.3.2 Identifying conflicting and
+incomplete instructions 1.3.3 Iterative prompt refinement and corrective
+strategies
+
+PROGRESS Topic 1.1: Teaching coverage complete. Topic 1.2: Teaching
+coverage complete. Topic 1.3: Teaching coverage complete.
+
+Domain 1 theoretical teaching coverage: Complete. Repository-based
+practice and assessment: Pending, to be completed after all domains have
+been taught.
+
+STUDY METHOD The agreed approach is to study domain by domain, topic by
+topic and subtopic by subtopic. No examination questions are introduced
+during theoretical teaching. Questions from relevant public practice
+repositories and mock exams are reserved until the entire domain
+syllabus has been taught.
