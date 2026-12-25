@@ -1,1 +1,0 @@
-AWS Certified Generative AI Developer, Professional (AIP-C01)
