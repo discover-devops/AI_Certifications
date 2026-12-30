@@ -5,7 +5,7 @@ Exam domains, from exam guide version 1.1, effective 7 December 2026.
 | Domain | Name | Weight | Notes |
 |---|---|---|---|
 | 1 | Task Definition and Prompting | 15% | [Domain 1 index](CCAO_F_Domain_1_Study_Notes/00_Domain_1_Index_and_Progress.md) |
-| 2 | Output Evaluation and Quality Control | 20% | |
+| 2 | Output Evaluation and Quality Control | 20% | [Domain 2 index](CCAO_F_Domain_2_Study_Notes/00_INDEX.md) |
 | 3 | Capability, Model, and Context Selection | 15% | |
 | 4 | Workflow Design and Integration | 18% | |
 | 5 | Configuration and Knowledge Management | 15% | |
